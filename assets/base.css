@@ -1,0 +1,39 @@
+/* ANOTHER PAPER — base styles shared by the shelf and the issues.
+   Only the frame lives here (paper, ink, type, spacing).
+   Each issue may load its own CSS after this one and override anything:
+   later rules with the same selector win (that is the "cascade" in CSS). */
+
+@import url('fonts/ibm-plex-mono.css');
+
+:root {
+  --paper: #f5f3ee;          /* the same off-white as deysha.github.io, used here as the page */
+  --ink:   #161616;
+  --faint: rgba(22, 22, 22, 0.45);
+  --rule:  rgba(22, 22, 22, 0.25);
+  --measure: 38rem;          /* maximum line length for reading */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 300;
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 4rem 1.5rem;
+}
+
+main { max-width: var(--measure); margin: 0 auto; }
+
+a { color: inherit; text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+
+.masthead { font-weight: 700; font-size: 1.6rem; letter-spacing: 0.08em; }
+.kicker   { color: var(--faint); font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; }
+.rule     { border: 0; border-top: 1px dashed var(--rule); margin: 2.5rem 0; }
+
+footer { margin-top: 4rem; color: var(--faint); font-size: 0.75rem; letter-spacing: 0.1em; }
+footer a { color: var(--faint); }

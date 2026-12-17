@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANOTHER PAPER</title>
+<meta name="description" content="ANOTHER PAPER — an experimental zine by Deysha Poyser on the reflexive and sensitive side of scientific work.">
+<!-- Relative path: "assets/..." resolves inside this repo (deysha.github.io/anotherpaper/assets/...).
+     A leading slash ("/assets/...") would point to the main site's repo instead. -->
+<link rel="stylesheet" href="assets/base.css">
+<style>
+  /* The shelf: one row per issue. Add a new <li> when an issue is published. */
+  .shelf { list-style: none; }
+  .shelf li {
+    display: grid;
+    grid-template-columns: 4rem 1fr auto;   /* number | title | status */
+    gap: 1rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .shelf .num    { font-weight: 700; }
+  .shelf .status { color: var(--faint); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; }
+</style>
+<!-- ANALYTICS SLOT: paste the visit-counter <script> line here once decided. Same in every page. -->
+</head>
+<body>
+<main>
+  <p class="kicker">deysha poyser · zine</p>
+  <h1 class="masthead">ANOTHER PAPER</h1>
+
+  <hr class="rule">
+
+  <p>An experimental publication about the reflexive and sensitive side of scientific work.</p>
+
+  <hr class="rule">
+
+  <p class="kicker">issues</p>
+  <ul class="shelf">
+    <li>
+      <span class="num">#1</span>
+      <a href="01/">ANOTHER PAPER #1</a>
+      <span class="status">in preparation</span>
+    </li>
+  </ul>
+
+  <footer>
+    <a href="https://deysha.github.io/">← deysha.github.io</a>
+  </footer>
+</main>
+</body>
+</html>
